@@ -1,0 +1,7 @@
+CREATE TABLE messages (
+    Id BIGSERIAL PRIMARY KEY,
+    FromUId BIGINT REFERENCES users(id) NOT NULL,
+    FromuName VARCHAR(50) NOT NULL,
+    MessageText VARCHAR(1000) NOT NULL,
+    Send_at TIMESTAMP NOT NULL
+);
